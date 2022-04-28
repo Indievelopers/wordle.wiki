@@ -1,1 +1,1 @@
-Welcome to the wordle wiki!
+Welcome to the wordle wiki! :space_invader:
